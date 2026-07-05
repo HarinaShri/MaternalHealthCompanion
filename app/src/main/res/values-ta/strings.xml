@@ -1,0 +1,96 @@
+<resources>
+    <string name="app_name">தாய்மை நல துணை</string>
+    <string name="welcome_message">உங்கள் தாய்மை நலத் துணையை வரவேற்கிறோம்</string>
+    <string name="emergency_sos">அவசர கால அழைப்பு (SOS)</string>
+    <string name="pregnancy_month">கர்ப்ப மாதம்</string>
+    <string name="schemes">அரசு திட்டங்கள்</string>
+    <string name="diet_chart">உணவு அட்டவணை</string>
+    <string name="medicines"> மருந்துகள்</string>
+    <string name="chatbot">அடிக்கடி கேட்கப்படும் கேள்விகள் மற்றும் சாட்பாட்</string>
+    
+    <!-- Login Screen -->
+    <string name="login_title">தாய்மை நலம் - உள்நுழைவு</string>
+    <string name="login_welcome">மீண்டும் வருக! தொடர தயவுசெய்து உள்நுழையவும்.</string>
+    <string name="email_or_phone">மின்னஞ்சல் அல்லது தொலைபேசி எண்</string>
+    <string name="password">கடவுச்சொல்</string>
+    <string name="remember_me">என்னை நினைவில் கொள்க</string>
+    <string name="forgot_password">கடவுச்சொல்லை மறந்துவிட்டீர்களா?</string>
+    <string name="login_button">உள்நுழை</string>
+    <string name="no_account">கணக்கு இல்லையா? பதிவு செய்க</string>
+    <string name="login_error_empty">மின்னஞ்சல் மற்றும் கடவுச்சொல்லை உள்ளிடவும்</string>
+    <string name="reset_password">கடவுச்சொல்லை மீட்டமை</string>
+    <string name="reset_instruction">உங்கள் பதிவு செய்யப்பட்ட மின்னஞ்சல் முகவரியை உள்ளிடவும், கடவுச்சொல்லை மீட்டமைப்பதற்கான இணைப்பை நாங்கள் அனுப்புவோம்.</string>
+    <string name="send_reset_link">மீட்டமைப்பு இணைப்பை அனுப்பு</string>
+    <string name="cancel">ரத்துசெய்</string>
+    <string name="done">முடிந்தது</string>
+    <string name="saving">சேமிக்கப்படுகிறது…</string>
+    
+    <!-- Signup Screen -->
+    <string name="signup_title">கணக்கை உருவாக்கு</string>
+    <string name="full_name">முழு பெயர்</string>
+    <string name="signup_button">பதிவு செய்</string>
+    <string name="already_have_account">ஏற்கனவே கணக்கு உள்ளதா? உள்நுழைக</string>
+    <string name="signup_error_empty">அனைத்து புலங்களையும் நிரப்பவும்</string>
+    
+    <!-- Dashboard -->
+    <string name="month_of_preg">கர்ப்பத்தின் %1$d -வது மாதம்</string>
+    <string name="health_alerts">சுகாதார எச்சரிக்கைகள்</string>
+    <string name="quick_actions">விரைவுச் செயல்கள்</string>
+    <string name="planner">திட்டமிடுபவர்</string>
+    <string name="exercises">பயிற்சிகள்</string>
+    <string name="update_profile">சுயவிவரத்தைப் புதுப்பிக்கவும்</string>
+    <string name="sos_sending_in">அவசர செய்தி அனுப்பப்படுகிறது...</string>
+    <string name="open_menu">பட்டியலைத் திற</string>
+    
+    <!-- Planner -->
+    <string name="daily_planner">தினசரி திட்டமிடுபவர்</string>
+    <string name="meal_food_name">உணவு / உணவுப் பெயர்</string>
+    <string name="meal_time">உணவு நேரம்</string>
+    <string name="add_schedule_meal">உணவைச் சேர்த்து திட்டமிடுக</string>
+    <string name="med_name">மருந்தின் பெயர்</string>
+    <string name="reminder_time">நினைவூட்டல் நேரம்</string>
+    <string name="add_schedule_med">நினைவூட்டலைச் சேர்த்து திட்டமிடுக</string>
+    <string name="select_time">நேரத்தைத் தேர்ந்தெடு</string>
+    
+    <!-- Exercise -->
+    <string name="prenatal_yoga">பிரசவ கால யோகா மற்றும் உடற்பயிற்சி</string>
+    <string name="recommended_for_preg">கர்ப்பத்திற்கு பரிந்துரைக்கப்படுகிறது</string>
+    <string name="consult_doctor">எந்தவொரு புதிய உடற்பயிற்சியையும் தொடங்குவதற்கு முன் எப்போதும் உங்கள் மருத்துவரை அணுகவும்.</string>
+    <string name="watch_video">யூடியூப்பில் வீடியோவைப் பாருங்கள்</string>
+    <string name="safety_tips">பாதுகாப்பு குறிப்புகள்:</string>
+    
+    <!-- Profile Registration -->
+    <string name="complete_profile">உங்கள் சுயவிவரத்தை முடிக்கவும்</string>
+    <string name="mother_age">வயது</string>
+    <string name="blood_group">இரத்த வகை</string>
+    <string name="emergency_contact">அவசர தொடர்பு தொலைபேசி</string>
+    <string name="save_continue">சேமித்து தொடரவும்</string>
+    <string name="basic_info">அடிப்படை தகவல்</string>
+    <string name="diabetes">நீரிழிவு நோய் (Diabetes)</string>
+    <string name="blood_pressure">இரத்த அழுத்தம் (BP)</string>
+    <string name="thyroid">தைராய்டு (Thyroid)</string>
+    <string name="anemia">இரத்த சோகை (Anemia)</string>
+    <string name="emergency_contacts_title">அவசர கால தொடர்புகள்</string>
+    <string name="primary_contact">முதன்மை அவசர எண் *</string>
+    <string name="secondary_contact">இரண்டாவது அவசர எண் (விருப்பத்தேர்வு)</string>
+    <string name="personalize_msg">இந்தத் தகவல்கள் உங்கள் அனுபவத்தைத் தனிப்பயனாக்க உதவுகின்றன.</string>
+    
+    <!-- Schemes -->
+    <string name="search_schemes">திட்டங்களைத் தேடுங்கள்...</string>
+    <string name="benefits_label">பலன்கள்: %1$s</string>
+    <string name="eligibility_label">தகுதி: %1$s</string>
+    <string name="pm_mvy_name">பிரதம மந்திரி மாத்ரு வந்தனா யோஜனா</string>
+    <string name="pm_mvy_benefits">₹5000 மூன்று தவணைகளில்</string>
+    <string name="pm_mvy_eligibility">முதல் உயிருடன் பிறக்கும் குழந்தை</string>
+    <string name="js_y_name">ஜனனி சுரக்ஷா யோஜனா</string>
+    <string name="js_y_benefits">மருத்துவமனை பிரசவத்திற்கு ரொக்க உதவி</string>
+    <string name="js_y_eligibility">வறுமைக் கோட்டிற்கு கீழ் உள்ள கர்ப்பிணிப் பெண்கள்</string>
+    <string name="jss_k_name">ஜனனி சிசு சுரக்ஷா காரியக்ரம்</string>
+    <string name="jss_k_benefits">இலவச போக்குவரத்து, மருந்துகள், உணவு, இரத்த வசதி</string>
+    <string name="jss_k_eligibility">அரசு சுகாதார நிலையங்களில் பிரசவிக்கும் அனைத்து கர்ப்பிணிப் பெண்கள்</string>
+
+    <!-- Chatbot -->
+    <string name="typing">தட்டச்சு செய்கிறது...</string>
+    <string name="type_query">உங்கள் கேள்வியைத் தட்டச்சு செய்க...</string>
+    <string name="send">அனுப்பு</string>
+</resources>

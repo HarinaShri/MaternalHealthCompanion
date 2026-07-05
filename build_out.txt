@@ -1,0 +1,2 @@
+'\" "C:\temp\gradle\gradle-8.4\bin\gradle.bat\' is not recognized as an internal or external command,
+operable program or batch file.

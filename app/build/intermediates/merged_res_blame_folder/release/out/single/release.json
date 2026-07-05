@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.agcodehers.maternalhealth.app-merged_res-63:/xml_sos_widget_info.xml.flat",
+        "source": "com.agcodehers.maternalhealth.app-main-64:/xml/sos_widget_info.xml"
+    },
+    {
+        "merged": "com.agcodehers.maternalhealth.app-merged_res-63:/layout_widget_sos.xml.flat",
+        "source": "com.agcodehers.maternalhealth.app-main-64:/layout/widget_sos.xml"
+    }
+]

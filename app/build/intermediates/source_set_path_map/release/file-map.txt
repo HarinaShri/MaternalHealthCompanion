@@ -1,0 +1,65 @@
+com.agcodehers.maternalhealth.app-customview-poolingcontainer-1.0.0-0 C:\Users\Win23\.gradle\caches\8.9\transforms\0a2c4c5dd3d8b277d664821d42cde797\transformed\customview-poolingcontainer-1.0.0\res
+com.agcodehers.maternalhealth.app-savedstate-ktx-1.2.1-1 C:\Users\Win23\.gradle\caches\8.9\transforms\0f2629c972b048e43907ee94a170cfa6\transformed\savedstate-ktx-1.2.1\res
+com.agcodehers.maternalhealth.app-ui-unit-release-2 C:\Users\Win23\.gradle\caches\8.9\transforms\16355f974554a86f78119a7047fe2f07\transformed\ui-unit-release\res
+com.agcodehers.maternalhealth.app-material-ripple-release-3 C:\Users\Win23\.gradle\caches\8.9\transforms\175b02e629e6e9142bd6534de2bf8fec\transformed\material-ripple-release\res
+com.agcodehers.maternalhealth.app-runtime-saveable-release-4 C:\Users\Win23\.gradle\caches\8.9\transforms\17c4093a5ab3ec8acd029df922a78d6a\transformed\runtime-saveable-release\res
+com.agcodehers.maternalhealth.app-annotation-experimental-1.3.0-5 C:\Users\Win23\.gradle\caches\8.9\transforms\198e5eecab3bc486ccd393c47df489cc\transformed\annotation-experimental-1.3.0\res
+com.agcodehers.maternalhealth.app-lifecycle-viewmodel-ktx-2.6.2-6 C:\Users\Win23\.gradle\caches\8.9\transforms\1c9f024ce11c611ef4c5f149841409c3\transformed\lifecycle-viewmodel-ktx-2.6.2\res
+com.agcodehers.maternalhealth.app-browser-1.4.0-7 C:\Users\Win23\.gradle\caches\8.9\transforms\1dea42cab6204e106b663fcc3d6b2557\transformed\browser-1.4.0\res
+com.agcodehers.maternalhealth.app-material-icons-core-release-8 C:\Users\Win23\.gradle\caches\8.9\transforms\21460d199749b3b9411f9e3f88b1c6d3\transformed\material-icons-core-release\res
+com.agcodehers.maternalhealth.app-ui-text-release-9 C:\Users\Win23\.gradle\caches\8.9\transforms\2420acb9d92ecbd1eb7fb02d970ecfd9\transformed\ui-text-release\res
+com.agcodehers.maternalhealth.app-foundation-layout-release-10 C:\Users\Win23\.gradle\caches\8.9\transforms\2a1ea05a87f7e3892b56f4bbd638c2ae\transformed\foundation-layout-release\res
+com.agcodehers.maternalhealth.app-sqlite-2.4.0-11 C:\Users\Win23\.gradle\caches\8.9\transforms\2bd116c71584eff17c26d9be3b238151\transformed\sqlite-2.4.0\res
+com.agcodehers.maternalhealth.app-lifecycle-viewmodel-savedstate-2.6.2-12 C:\Users\Win23\.gradle\caches\8.9\transforms\2ce10f31a2289a35c6c509cfbf79317b\transformed\lifecycle-viewmodel-savedstate-2.6.2\res
+com.agcodehers.maternalhealth.app-savedstate-1.2.1-13 C:\Users\Win23\.gradle\caches\8.9\transforms\34d9af09c9d479fe591e20f131eef70d\transformed\savedstate-1.2.1\res
+com.agcodehers.maternalhealth.app-animation-core-release-14 C:\Users\Win23\.gradle\caches\8.9\transforms\3d2569cbb3d743596ee19bf4e79a4a8f\transformed\animation-core-release\res
+com.agcodehers.maternalhealth.app-material3-1.1.1-15 C:\Users\Win23\.gradle\caches\8.9\transforms\3ea39de6772b09964a285a2992ec0bd3\transformed\material3-1.1.1\res
+com.agcodehers.maternalhealth.app-play-services-measurement-api-21.5.0-16 C:\Users\Win23\.gradle\caches\8.9\transforms\45c7edc16b80e8390ef488bb8951957b\transformed\play-services-measurement-api-21.5.0\res
+com.agcodehers.maternalhealth.app-ui-release-17 C:\Users\Win23\.gradle\caches\8.9\transforms\50cce6357e24195283937cecbbafce47\transformed\ui-release\res
+com.agcodehers.maternalhealth.app-lifecycle-runtime-2.6.2-18 C:\Users\Win23\.gradle\caches\8.9\transforms\50e10de87f157eccbce8056a3e119633\transformed\lifecycle-runtime-2.6.2\res
+com.agcodehers.maternalhealth.app-firebase-common-20.4.2-19 C:\Users\Win23\.gradle\caches\8.9\transforms\54e00952c8088267f1ca3dbe2379c6b4\transformed\firebase-common-20.4.2\res
+com.agcodehers.maternalhealth.app-lifecycle-service-2.6.2-20 C:\Users\Win23\.gradle\caches\8.9\transforms\57b6d34482fedc237c50f86d7a6ac4ee\transformed\lifecycle-service-2.6.2\res
+com.agcodehers.maternalhealth.app-core-1.12.0-21 C:\Users\Win23\.gradle\caches\8.9\transforms\6330eb55e15c087d1e8221c8e03616e8\transformed\core-1.12.0\res
+com.agcodehers.maternalhealth.app-ui-graphics-release-22 C:\Users\Win23\.gradle\caches\8.9\transforms\68e9d55a7a526c44d5638499b88b94fd\transformed\ui-graphics-release\res
+com.agcodehers.maternalhealth.app-navigation-common-ktx-2.7.4-23 C:\Users\Win23\.gradle\caches\8.9\transforms\69430adac804ce009ebd608f8b0d0e50\transformed\navigation-common-ktx-2.7.4\res
+com.agcodehers.maternalhealth.app-navigation-compose-2.7.4-24 C:\Users\Win23\.gradle\caches\8.9\transforms\6f3cded490f538204a75cc447ae40b7d\transformed\navigation-compose-2.7.4\res
+com.agcodehers.maternalhealth.app-activity-ktx-1.8.0-25 C:\Users\Win23\.gradle\caches\8.9\transforms\7ba3c949a69fddf652d5aa38eed19950\transformed\activity-ktx-1.8.0\res
+com.agcodehers.maternalhealth.app-navigation-common-2.7.4-26 C:\Users\Win23\.gradle\caches\8.9\transforms\809f24eb73fa12e0247e2582817baf34\transformed\navigation-common-2.7.4\res
+com.agcodehers.maternalhealth.app-play-services-base-18.1.0-27 C:\Users\Win23\.gradle\caches\8.9\transforms\8b200cc9c04a69c63f59bdc1190c67bd\transformed\play-services-base-18.1.0\res
+com.agcodehers.maternalhealth.app-lifecycle-viewmodel-2.6.2-28 C:\Users\Win23\.gradle\caches\8.9\transforms\8c9b3f33d7909fdff6d60be660076cc4\transformed\lifecycle-viewmodel-2.6.2\res
+com.agcodehers.maternalhealth.app-lifecycle-livedata-2.6.2-29 C:\Users\Win23\.gradle\caches\8.9\transforms\921b52a0ae8657319a050c91c0e7f8f5\transformed\lifecycle-livedata-2.6.2\res
+com.agcodehers.maternalhealth.app-work-runtime-2.8.1-30 C:\Users\Win23\.gradle\caches\8.9\transforms\9472f2d12bd2d99808a6ff6006e8c48b\transformed\work-runtime-2.8.1\res
+com.agcodehers.maternalhealth.app-lifecycle-process-2.6.2-31 C:\Users\Win23\.gradle\caches\8.9\transforms\964a9fd4cc2f4bdded39578fb5707e37\transformed\lifecycle-process-2.6.2\res
+com.agcodehers.maternalhealth.app-play-services-basement-18.1.0-32 C:\Users\Win23\.gradle\caches\8.9\transforms\97405916a445b0a4ddf8428e59da6fc7\transformed\play-services-basement-18.1.0\res
+com.agcodehers.maternalhealth.app-activity-1.8.0-33 C:\Users\Win23\.gradle\caches\8.9\transforms\a3c51d2e48da93e453289cf41c2331de\transformed\activity-1.8.0\res
+com.agcodehers.maternalhealth.app-foundation-release-34 C:\Users\Win23\.gradle\caches\8.9\transforms\a8cce326c666efde703a5ff6e7348f5b\transformed\foundation-release\res
+com.agcodehers.maternalhealth.app-coordinatorlayout-1.0.0-35 C:\Users\Win23\.gradle\caches\8.9\transforms\afbd0bef3d99fc999a7a89f57dd1abad\transformed\coordinatorlayout-1.0.0\res
+com.agcodehers.maternalhealth.app-work-runtime-ktx-2.8.1-36 C:\Users\Win23\.gradle\caches\8.9\transforms\b031fb6d8582ae8240fb6e171c7f8ce2\transformed\work-runtime-ktx-2.8.1\res
+com.agcodehers.maternalhealth.app-lifecycle-runtime-ktx-2.6.2-37 C:\Users\Win23\.gradle\caches\8.9\transforms\b5479c8811851abe232fa527971cbcaa\transformed\lifecycle-runtime-ktx-2.6.2\res
+com.agcodehers.maternalhealth.app-profileinstaller-1.3.0-38 C:\Users\Win23\.gradle\caches\8.9\transforms\b7525170e8d62c72d224a2b92de5d001\transformed\profileinstaller-1.3.0\res
+com.agcodehers.maternalhealth.app-ui-tooling-preview-release-39 C:\Users\Win23\.gradle\caches\8.9\transforms\c6dd68fc1fb3874115c84a3633604a75\transformed\ui-tooling-preview-release\res
+com.agcodehers.maternalhealth.app-room-ktx-2.6.0-40 C:\Users\Win23\.gradle\caches\8.9\transforms\c6e561d8db8b424fbb00e145833be943\transformed\room-ktx-2.6.0\res
+com.agcodehers.maternalhealth.app-ads-adservices-1.0.0-beta05-41 C:\Users\Win23\.gradle\caches\8.9\transforms\c79e6f5afc816628c93345b156a5498c\transformed\ads-adservices-1.0.0-beta05\res
+com.agcodehers.maternalhealth.app-core-ktx-1.12.0-42 C:\Users\Win23\.gradle\caches\8.9\transforms\caca8ce684a2ffe35e759a9d04dea673\transformed\core-ktx-1.12.0\res
+com.agcodehers.maternalhealth.app-ui-util-release-43 C:\Users\Win23\.gradle\caches\8.9\transforms\cd74a7543203d701e1a17590eaeb7ad0\transformed\ui-util-release\res
+com.agcodehers.maternalhealth.app-runtime-release-44 C:\Users\Win23\.gradle\caches\8.9\transforms\d1ec41c65736ff3709df3d1ccd0fb2b8\transformed\runtime-release\res
+com.agcodehers.maternalhealth.app-sqlite-framework-2.4.0-45 C:\Users\Win23\.gradle\caches\8.9\transforms\d25e32fe01c29008a14354d21b04a4cb\transformed\sqlite-framework-2.4.0\res
+com.agcodehers.maternalhealth.app-lifecycle-livedata-core-2.6.2-46 C:\Users\Win23\.gradle\caches\8.9\transforms\d3b0a3c1f0753a1861e96e52312c913a\transformed\lifecycle-livedata-core-2.6.2\res
+com.agcodehers.maternalhealth.app-ui-geometry-release-47 C:\Users\Win23\.gradle\caches\8.9\transforms\d5476d153b981118be1432da5d6419e8\transformed\ui-geometry-release\res
+com.agcodehers.maternalhealth.app-core-runtime-2.2.0-48 C:\Users\Win23\.gradle\caches\8.9\transforms\d66c2600884d1453524d134dcb21a069\transformed\core-runtime-2.2.0\res
+com.agcodehers.maternalhealth.app-lifecycle-viewmodel-compose-2.6.2-49 C:\Users\Win23\.gradle\caches\8.9\transforms\d7fe10e96b5cc7727b4b0d4d81e62a05\transformed\lifecycle-viewmodel-compose-2.6.2\res
+com.agcodehers.maternalhealth.app-room-runtime-2.6.0-50 C:\Users\Win23\.gradle\caches\8.9\transforms\db2568be1abd36f0abe8900417857bad\transformed\room-runtime-2.6.0\res
+com.agcodehers.maternalhealth.app-ads-adservices-java-1.0.0-beta05-51 C:\Users\Win23\.gradle\caches\8.9\transforms\de5041a9b80c63c15f85d9933121841c\transformed\ads-adservices-java-1.0.0-beta05\res
+com.agcodehers.maternalhealth.app-startup-runtime-1.1.1-52 C:\Users\Win23\.gradle\caches\8.9\transforms\e22a0860b944786c10f55cdd43912960\transformed\startup-runtime-1.1.1\res
+com.agcodehers.maternalhealth.app-emoji2-1.4.0-53 C:\Users\Win23\.gradle\caches\8.9\transforms\e569effb1ef2f346eab457ee2756c62e\transformed\emoji2-1.4.0\res
+com.agcodehers.maternalhealth.app-animation-release-54 C:\Users\Win23\.gradle\caches\8.9\transforms\e8dd199ff3f0d2bbfcc533f1b177a7d9\transformed\animation-release\res
+com.agcodehers.maternalhealth.app-navigation-runtime-ktx-2.7.4-55 C:\Users\Win23\.gradle\caches\8.9\transforms\f40572e66d5c9c289caa0a98baf85505\transformed\navigation-runtime-ktx-2.7.4\res
+com.agcodehers.maternalhealth.app-navigation-runtime-2.7.4-56 C:\Users\Win23\.gradle\caches\8.9\transforms\fa01b1639bbf490d0b08e50c8febe64f\transformed\navigation-runtime-2.7.4\res
+com.agcodehers.maternalhealth.app-activity-compose-1.8.0-57 C:\Users\Win23\.gradle\caches\8.9\transforms\fc41f6989822de3001a1c444d27ec1b5\transformed\activity-compose-1.8.0\res
+com.agcodehers.maternalhealth.app-res-58 D:\AG CODEHERS\MaternalHealthCompanion\app\build\generated\res\processReleaseGoogleServices
+com.agcodehers.maternalhealth.app-resValues-59 D:\AG CODEHERS\MaternalHealthCompanion\app\build\generated\res\resValues\release
+com.agcodehers.maternalhealth.app-packageReleaseResources-60 D:\AG CODEHERS\MaternalHealthCompanion\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.agcodehers.maternalhealth.app-packageReleaseResources-61 D:\AG CODEHERS\MaternalHealthCompanion\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.agcodehers.maternalhealth.app-merged_res-62 D:\AG CODEHERS\MaternalHealthCompanion\app\build\intermediates\merged_res\release
+com.agcodehers.maternalhealth.app-main-63 D:\AG CODEHERS\MaternalHealthCompanion\app\src\main\res
+com.agcodehers.maternalhealth.app-release-64 D:\AG CODEHERS\MaternalHealthCompanion\app\src\release\res

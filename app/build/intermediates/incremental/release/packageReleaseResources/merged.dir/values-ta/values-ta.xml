@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">தாய்மை நலம்</string>
+    <string name="chatbot">கேள்வி-பதில் &amp; சாட்போட்</string>
+    <string name="diet_chart">உணவு முறை</string>
+    <string name="emergency_sos">அவசர உதவி (SOS)</string>
+    <string name="medicines">மருந்துகள்</string>
+    <string name="pregnancy_month">கர்ப்ப மாதம்</string>
+    <string name="schemes">அரசு திட்டங்கள்</string>
+    <string name="welcome_message">உங்கள் தாய்மை நல தோழிக்கு வரவேற்கிறோம்</string>
+</resources>

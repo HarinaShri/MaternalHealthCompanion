@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.1.1" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.agcodehers.maternalhealth.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.string.welcome_message"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="3"
+            column="13"
+            startOffset="87"
+            endLine="3"
+            endColumn="35"
+            endOffset="109"/>
+        <entry
+            name="model"
+            string="id[btn_sos_widget(D)],layout[widget_sos(U)],string[chatbot(U),medicines(U),pregnancy_month(D),welcome_message(D),schemes(U),app_name(U),diet_chart(U),emergency_sos(U)],style[Theme_MaternalHealthCompanion(U)],xml[sos_widget_info(U)];b^1;;;"/>
+        <location id="R.string.pregnancy_month"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="5"
+            column="13"
+            startOffset="229"
+            endLine="5"
+            endColumn="35"
+            endOffset="251"/>
+    </map>
+
+</incidents>

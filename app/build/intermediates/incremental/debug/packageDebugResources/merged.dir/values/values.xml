@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_schedule_meal">Add &amp; Schedule Meal</string>
+    <string name="add_schedule_med">Add &amp; Schedule Reminder</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="anemia">Anemia</string>
+    <string name="app_name">Maternal Health Companion</string>
+    <string name="basic_info">Basic Information</string>
+    <string name="benefits_label">Benefits: %1$s</string>
+    <string name="blood_group">Blood Group</string>
+    <string name="blood_pressure">Blood Pressure</string>
+    <string name="cancel">Cancel</string>
+    <string name="chatbot">FAQ &amp; Chatbot</string>
+    <string name="complete_profile">Complete Your Profile</string>
+    <string name="consult_doctor">Always consult your doctor before starting any new exercise routine.</string>
+    <string name="daily_planner">Daily Planner</string>
+    <string name="diabetes">Diabetes</string>
+    <string name="diet_chart">Diet Chart</string>
+    <string name="done">Done</string>
+    <string name="eligibility_label">Eligibility: %1$s</string>
+    <string name="email_or_phone">Email or Phone Number</string>
+    <string name="emergency_contact">Emergency Contact Phone</string>
+    <string name="emergency_contacts_title">Emergency Contacts</string>
+    <string name="emergency_sos">Emergency SOS</string>
+    <string name="english">English</string>
+    <string name="exercises">Exercises</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="full_name">Full Name</string>
+    <string name="gcm_defaultSenderId" translatable="false">450445116772</string>
+    <string name="google_api_key" translatable="false">AIzaSyD3X_yOjvTRJO0B7A649wEkACXPmU5y23w</string>
+    <string name="google_app_id" translatable="false">1:450445116772:android:ad52b2841fddb39a5d2671</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyD3X_yOjvTRJO0B7A649wEkACXPmU5y23w</string>
+    <string name="google_storage_bucket" translatable="false">maternalhealthcompanion.firebasestorage.app</string>
+    <string name="health_alerts">Health Alerts</string>
+    <string name="js_y_benefits">Cash assistance for institutional delivery</string>
+    <string name="js_y_eligibility">BPL pregnant women</string>
+    <string name="js_y_name">Janani Suraksha Yojana</string>
+    <string name="jss_k_benefits">Free transport, drugs, diet, blood provision</string>
+    <string name="jss_k_eligibility">All pregnant women delivering in public health institutions</string>
+    <string name="jss_k_name">Janani Shishu Suraksha Karyakaram</string>
+    <string name="login_button">Login</string>
+    <string name="login_error_empty">Please enter email and password</string>
+    <string name="login_title">Maternal Health Login</string>
+    <string name="login_welcome">Welcome back! Please sign in to continue.</string>
+    <string name="meal_food_name">Meal / Food Name</string>
+    <string name="meal_time">Meal Time</string>
+    <string name="med_name">Medicine Name</string>
+    <string name="medicines">Medicines</string>
+    <string name="month_of_preg">Month %1$d of Pregnancy</string>
+    <string name="mother_age">Age</string>
+    <string name="no_account">Don\'t have an account? Sign Up</string>
+    <string name="open_menu">Open Menu</string>
+    <string name="password">Password</string>
+    <string name="personalize_msg">This information helps personalise your experience.</string>
+    <string name="planner">Planner</string>
+    <string name="pm_mvy_benefits">₹5000 in three installments</string>
+    <string name="pm_mvy_eligibility">First live birth</string>
+    <string name="pm_mvy_name">Pradhan Mantri Matru Vandana Yojana</string>
+    <string name="pregnancy_month">Pregnancy Month</string>
+    <string name="prenatal_yoga">Prenatal Yoga &amp; Exercise</string>
+    <string name="primary_contact">Primary Emergency Number *</string>
+    <string name="project_id" translatable="false">maternalhealthcompanion</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="recommended_for_preg">Recommended for Pregnancy</string>
+    <string name="remember_me">Remember me</string>
+    <string name="reminder_time">Reminder Time</string>
+    <string name="reset_instruction">Enter your registered email address and we\'ll send you a link to reset your password.</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="safety_tips">Safety Tips:</string>
+    <string name="save_continue">Save &amp; Continue</string>
+    <string name="saving">Saving…</string>
+    <string name="schemes">Government Schemes</string>
+    <string name="search_schemes">Search schemes...</string>
+    <string name="secondary_contact">Secondary Emergency Number (Optional)</string>
+    <string name="select_language">Select Language</string>
+    <string name="select_time">Select Time</string>
+    <string name="send">Send</string>
+    <string name="send_reset_link">Send Reset Link</string>
+    <string name="signup_button">Sign Up</string>
+    <string name="signup_error_empty">Please fill in all fields</string>
+    <string name="signup_title">Create an Account</string>
+    <string name="sos_sending_in">Sending SOS in...</string>
+    <string name="tamil">Tamil (தமிழ்)</string>
+    <string name="thyroid">Thyroid</string>
+    <string name="type_query">Type your query...</string>
+    <string name="typing">Typing...</string>
+    <string name="update_profile">Update My Profile</string>
+    <string name="watch_video">Watch Video on YouTube</string>
+    <string name="welcome_message">Welcome to your Maternal Health Companion</string>
+    <style name="Theme.MaternalHealthCompanion" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#FF4081</item>
+    </style>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Maternal Health Companion</string>
+    <string name="chatbot">FAQ &amp; Chatbot</string>
+    <string name="diet_chart">Diet Chart</string>
+    <string name="emergency_sos">Emergency SOS</string>
+    <string name="gcm_defaultSenderId" translatable="false">450445116772</string>
+    <string name="google_api_key" translatable="false">AIzaSyD3X_yOjvTRJO0B7A649wEkACXPmU5y23w</string>
+    <string name="google_app_id" translatable="false">1:450445116772:android:ad52b2841fddb39a5d2671</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyD3X_yOjvTRJO0B7A649wEkACXPmU5y23w</string>
+    <string name="google_storage_bucket" translatable="false">maternalhealthcompanion.firebasestorage.app</string>
+    <string name="medicines">Medicines</string>
+    <string name="pregnancy_month">Pregnancy Month</string>
+    <string name="project_id" translatable="false">maternalhealthcompanion</string>
+    <string name="schemes">Government Schemes</string>
+    <string name="welcome_message">Welcome to your Maternal Health Companion</string>
+    <style name="Theme.MaternalHealthCompanion" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#FF4081</item>
+    </style>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "450445116772",
+    "project_id": "maternalhealthcompanion",
+    "storage_bucket": "maternalhealthcompanion.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:450445116772:android:ad52b2841fddb39a5d2671",
+        "android_client_info": {
+          "package_name": "com.agcodehers.maternalhealth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3X_yOjvTRJO0B7A649wEkACXPmU5y23w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

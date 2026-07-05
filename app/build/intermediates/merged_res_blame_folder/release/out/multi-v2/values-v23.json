@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.agcodehers.maternalhealth.app-mergeReleaseResources-61:/values-v23/values-v23.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Win23\\.gradle\\caches\\8.9\\transforms\\9472f2d12bd2d99808a6ff6006e8c48b\\transformed\\work-runtime-2.8.1\\res\\values-v23\\values-v23.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,121",
+                        "endColumns": "65,62",
+                        "endOffsets": "116,179"
+                    }
+                }
+            ]
+        }
+    ]
+}

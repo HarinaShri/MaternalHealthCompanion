@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "maternalhealthcompanion",
+  "private_key_id": "d61ef0222ece68f7bf37e2fc4a974aaef8dad0d2",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDMMMWPZRv2WdHT\nUFa9dkEZx6PyFX4BJb6sfHSofUHviK1irGOyWjoOWZTg4b2BzYAdwBo8zbquVNib\n+q+iknJl/mGT+hOx2IuI0eLXDkjSOiGiQ+hTYsVGjz/2ZP9hWl0aJoZDZuhlLClj\nDDBfp2IN6uchaKEyHUH6zHtuzwd0PMkaClWoIch0E5hzImLBMdnVWw4BojF+dv6j\nCoYFhl1f1WXEPYddih/BmDljgQ85BWHLwuc5vQUu6iW/29/E1FJ9rA4NeEfg+Mdx\n4eNV0U4gfJFWJgZ1kYeepcBFgWn6a3KFx455dv/EgtvOD5X5J8oEgpyW1ZOiLbmG\n0vx+viz9AgMBAAECggEAN7jNiQK6HUHIqWaArUZioKLjAhLMZorC3HZALaS1BCWj\nz0wlDsxhkH3wy2e/G/eVEUlVv6cS3TUpQXOpT2+wiVXgkg3KJxvlhCpmwXJT/A7C\nE/J9KZhIJqe7+ET6jjonMxY1SJqCK+3fw3hVkRzv/MVQWsUfTDpAwazguE4GBjl8\nzyQgb+1troarS4mn/YGjwY179xS7nMMfpf+zh7YjiCNzo8uYf/PIQsmAH4j+aAfP\n9f8V2VSvZ9DB4cR/4G00Ef0SCW40elflEnijJveN59cFkEdDch4K7jWJm6zpwnYn\nLRqKrndz1PNkyjv5FsmSuAhHENN5nQbGDhTZEzTbPwKBgQD+7V7Rzp4OP+gWvV+J\nOtyLG6y6NV6mlpulSSpKIGE2VOgZAxZT8n0acAqj3/7lOkFslMhvs97Iu/J9Rai0\n2bmr6209vqhhxp4aRFxrormUKy3+ZFYxgE8GKu8yYAz7cgX7CB2PEhd67X+nmmIm\nc5+e27s3Zpluh7EIVlM3uByR6wKBgQDNDL5NFyVNkzBaw/9GsiHm5Tw483BJHkhf\nmPBO6Z99y9osF+ocgCrP/ZGUNerX+3wCIPhHb53MRuCz4qMUhJXov+e9qBe4k4vN\ntzLAf9wTB2/ONStPVKue0E+wVw7hq3lnf5YPrcSOwsw92QP7JP0DpqR/BETIysCN\n0krckoAatwKBgFtkL9UZtLI5GPRmCcUB1CUO09qh3X/tiHk2BLI0b4Vx5Q9qeuu3\niEAdIMNlP1VgkCnkIQNiwaDHOITOn0/OqnDG4w/6tRTwhqe2EEgKO2uyGzgTMo9m\nh24XoE83/g967kfzvd0XyFEqqdQlVcChPP1Pmwuefa0RelcZ05WrLJrnAoGBAJoF\n1Hx7wl1/DndfekVUUPrrfk0ZL2L9CEgmzXu5KUCI+5zbadN2wrHxOoUl6v3JveCr\ne1PNl652HxuARheHcEOgwyZHOWpACmfAELNgV6NDlsxCTAIPC8sDlphTDK6e61a/\nE607TcYetORQOxlPM26mojF2t2RMSE8/g1QkB24JAoGAH19bfdlgyZ9ZNz2uXERt\n8aZfIxSR/GNruqCXjTagGCgg2DYsnZ0DTRg+FO1hLhx8aLGidksTgW164BVR+SFY\nlfyydTxTiQAAHmcWvSfQZbnlK7/r5ZAMgKaOGRzkG53hEnOIMc91y4kNnzHo3v2T\nm7T2oHoyulXm1PpgHQZMrZM=\n-----END PRIVATE KEY-----\n",
+  "client_email": "dialogflow-client@maternalhealthcompanion.iam.gserviceaccount.com",
+  "client_id": "103927988633133000611",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/dialogflow-client%40maternalhealthcompanion.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

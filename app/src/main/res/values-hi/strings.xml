@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">मातृत्व स्वास्थ्य संगिनी</string>
+    <string name="welcome_message">आपकी मातृत्व स्वास्थ्य संगिनी में स्वागत है</string>
+    <string name="emergency_sos">आपातकालीन (SOS)</string>
+    <string name="pregnancy_month">गर्भावस्था का महीना</string>
+    <string name="schemes">सरकारी योजनाएं</string>
+    <string name="diet_chart">आहार चार्ट</string>
+    <string name="medicines">दवाइयां</string>
+    <string name="chatbot">सामान्य प्रश्न और चैटबॉट</string>
+</resources>

@@ -1,0 +1,93 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.9/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:processDebugGoogleServices UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+
+> Task :app:compileDebugKotlin FAILED
+gradle.bat : e: file:///C:/Users/Win23/.gradle/caches/8.9/
+transforms/7df60239ab81479f17f3271448e06be8/transformed/pl
+ay-services-measurement-impl-23.2.0-api.jar!/META-INF/java
+.com.google.android.gms.libs.filecompliance.proto_file_acc
+ess_api_type_kt_proto_lite.kotlin_module Module was 
+compiled with an incompatible version of Kotlin. The 
+binary version of its metadata is 2.2.0, expected version 
+is 2.0.0.
+At line:1 char:48
++ ... va\jdk-17"; & 
+'C:\Users\Win23\.gradle\wrapper\dists\gradle-8.9-bin\90 
+...
++                 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (e: file:///C 
+   :/U...rsion is 2.0.0.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+e: file:///C:/Users/Win23/.gradle/caches/8.9/transforms/7d
+f60239ab81479f17f3271448e06be8/transformed/play-services-m
+easurement-impl-23.2.0-api.jar!/META-INF/java.com.google.a
+sync.coroutines_annotations.kotlin_module Module was 
+compiled with an incompatible version of Kotlin. The 
+binary version of its metadata is 2.2.0, expected version 
+is 2.0.0.
+e: file:///C:/Users/Win23/.gradle/caches/8.9/transforms/7d
+f60239ab81479f17f3271448e06be8/transformed/play-services-m
+easurement-impl-23.2.0-api.jar!/META-INF/third_party.kotli
+n.protobuf.src.commonMain.kotlin.com.google.protobuf.kotli
+n_only_for_use_in_proto_generated_code_its_generator_and_t
+ests.kotlin_module Module was compiled with an 
+incompatible version of Kotlin. The binary version of its 
+metadata is 2.2.0, expected version is 2.0.0.
+e: file:///C:/Users/Win23/.gradle/caches/8.9/transforms/7d
+f60239ab81479f17f3271448e06be8/transformed/play-services-m
+easurement-impl-23.2.0-api.jar!/META-INF/third_party.kotli
+n.protobuf.src.commonMain.kotlin.com.google.protobuf.kotli
+n_shared_runtime.kotlin_module Module was compiled with 
+an incompatible version of Kotlin. The binary version of 
+its metadata is 2.2.0, expected version is 2.0.0.
+e: file:///C:/Users/Win23/.gradle/caches/8.9/transforms/de
+f01e2d5f74e302fc9d774bee0a2511/transformed/play-services-m
+easurement-api-23.2.0-api.jar!/META-INF/java.com.google.an
+droid.gmscore.integ.client.measurement_api_measurement_api
+.kotlin_module Module was compiled with an incompatible 
+version of Kotlin. The binary version of its metadata is 
+2.2.0, expected version is 2.0.0.
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.
+compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotli
+nCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log 
+output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.9/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 29s
+14 actionable tasks: 1 executed, 13 up-to-date

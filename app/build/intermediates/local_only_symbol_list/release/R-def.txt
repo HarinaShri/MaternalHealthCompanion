@@ -1,0 +1,20 @@
+R_DEF: Internal format may change without notice
+local
+id btn_sos_widget
+layout widget_sos
+string app_name
+string chatbot
+string diet_chart
+string emergency_sos
+string gcm_defaultSenderId
+string google_api_key
+string google_app_id
+string google_crash_reporting_api_key
+string google_storage_bucket
+string medicines
+string pregnancy_month
+string project_id
+string schemes
+string welcome_message
+style Theme.MaternalHealthCompanion
+xml sos_widget_info
